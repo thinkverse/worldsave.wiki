@@ -34,4 +34,4 @@ messages:
 # ------------------------------------------
 #  Self explanatory right? I hope...
 # ------------------------------------------
-prefix: '&7[&5WorldSave&7] &r'```
+prefix: '&7[&5WorldSave&7] &r'
